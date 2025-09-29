@@ -1,0 +1,10 @@
+3,Depozit Slatina
+10,Depozit Giurgiu
+12,Depozit Constanta
+30,Depozit Bucuresti
+28,Depozit Timisoara
+4,Depozit Rosiori
+9,Depozit Alexandria
+6,Depozit Targu Jiu
+57,Depozit Spania
+13,Depozit Braila

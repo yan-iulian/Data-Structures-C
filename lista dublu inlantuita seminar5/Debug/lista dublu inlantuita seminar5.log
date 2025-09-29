@@ -1,0 +1,14 @@
+﻿  fisier.c
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\fisier.c(67,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\fisier.c(59,12): error C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\fisier.c(62,12): error C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\fisier.c(64,2): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\fisier.c(66,12): error C4996: 'strtok': This function or variable may be unsafe. Consider using strtok_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\fisier.c(87,3): warning C4013: 'insertAtEnd' undefined; assuming extern returning int
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\fisier.c(76,6): error C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  lista.c
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\lista.c(122,9): warning C4477: 'printf' : format string '%s' requires an argument of type 'char *', but variadic argument 1 has type 'int'
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\lista.c(122,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 2 has type 'char *'
+  Main.c
+C:\Users\YAN\Desktop\C PROJECTS\lista dublu inlantuita seminar5\Main.c(1,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  Generating Code...

@@ -1,0 +1,3 @@
+﻿  Source.c
+C:\Users\YAN\Desktop\C PROJECTS\tema sdd2\Source.c(180): warning C4715: 'stergereTaskDinHeap': not all control paths return a value
+  tema sdd2.vcxproj -> C:\Users\YAN\Desktop\C PROJECTS\tema sdd2\x64\Debug\tema sdd2.exe

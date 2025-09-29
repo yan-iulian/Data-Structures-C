@@ -1,0 +1,11 @@
+6
+Porc,1,87
+Rata,2,2
+Marmota,3,8
+Cal,6,90
+Rechin,7,9
+Cioara,7,1
+
+
+
+

@@ -1,0 +1,10 @@
+1,RO123,Bucuresti,15,Aprilie,2023,5
+2,FR456,Paris,23,Martie,2022,0
+3,DE789,Berlin,9,Iunie,2024,10
+4,IT321,Roma,30,Decembrie,2021,15
+5,UK654,Londra,1,Ianuarie,2025,0
+6,ES987,Madrid,18,August,2023,7
+7,US111,New York,25,Noiembrie,2022,3
+8,CN222,Beijing,12,Octombrie,2024,20
+9,JP333,Tokyo,5,Februarie,2021,2
+10,GR444,Atena,7,Iulie,2023,0

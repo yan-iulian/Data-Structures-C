@@ -1,0 +1,22 @@
+2015,Ford Focus,1.6
+2010,Volkswagen Golf,1.4
+2018,Dacia Duster,1.5
+2020,Toyota Corolla,1.8
+2012,BMW 320i,2.0
+2016,Mercedes A180,1.5
+2019,Audi A3,1.4
+2011,Renault Megane,1.6
+2014,Opel Astra,1.4
+2021,Kia Ceed,1.5
+2008,Peugeot 308,1.6
+2017,Hyundai i30,1.4
+2013,Skoda Octavia,1.8
+2022,Tesla Model 3,0.0
+2015,Honda Civic,1.6
+2009,Mazda 3,1.6
+2016,Nissan Qashqai,1.5
+2020,Seat Leon,1.5
+2011,Chevrolet Cruze,1.6
+2017,Volvo V40,2.0
+2020,Audi,2.2
+2011,Dacia,1.7

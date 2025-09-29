@@ -1,0 +1,10 @@
+Marian,1051,7.89
+Iulian,1061,10
+Maria,1067,7.90
+Andra,1054,7.95
+Ioana,1067,9.87
+Andrei,1061,9.56
+Alexandra,1061,9.45
+Dorel,1055,4.87
+Mircea,1061,4.67
+Viorel,1065,7.87

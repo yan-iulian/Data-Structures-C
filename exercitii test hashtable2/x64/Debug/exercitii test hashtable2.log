@@ -1,0 +1,3 @@
+﻿  HashTable.c
+C:\Users\YAN\Desktop\C PROJECTS\exercitii test hashtable2\HashTable.c(75,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  exercitii test hashtable2.vcxproj -> C:\Users\YAN\Desktop\C PROJECTS\exercitii test hashtable2\x64\Debug\exercitii test hashtable2.exe

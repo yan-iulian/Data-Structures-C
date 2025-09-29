@@ -1,0 +1,10 @@
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\bin\Debug\seminar5.exe.config
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\bin\Debug\seminar5.exe
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\bin\Debug\seminar5.pdb
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\obj\Debug\seminar5.csproj.AssemblyReference.cache
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\obj\Debug\seminar5.Form1.resources
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\obj\Debug\seminar5.Properties.Resources.resources
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\obj\Debug\seminar5.csproj.GenerateResource.cache
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\obj\Debug\seminar5.csproj.CoreCompileInputs.cache
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\obj\Debug\seminar5.exe
+C:\Users\YAN\Desktop\C PROJECTS\seminar5\obj\Debug\seminar5.pdb

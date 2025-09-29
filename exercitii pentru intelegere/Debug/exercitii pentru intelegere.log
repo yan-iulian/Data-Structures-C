@@ -1,0 +1,4 @@
+﻿  Source.c
+C:\Users\YAN\Desktop\C PROJECTS\exercitii pentru intelegere\Source.c(21,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 2 has type 'int **'
+C:\Users\YAN\Desktop\C PROJECTS\exercitii pentru intelegere\Source.c(24,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 2 has type 'int ***'
+  exercitii pentru intelegere.vcxproj -> C:\Users\YAN\Desktop\C PROJECTS\exercitii pentru intelegere\Debug\exercitii pentru intelegere.exe
