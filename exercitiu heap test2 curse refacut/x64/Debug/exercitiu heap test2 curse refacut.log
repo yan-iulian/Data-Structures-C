@@ -1,6 +1,0 @@
-﻿  Source.c
-C:\Users\YAN\Desktop\C PROJECTS\exercitiu heap test2 curse refacut\Source.c(49,8): warning C4133: 'function': incompatible types - from 'CA *' to 'Heap *'
-C:\Users\YAN\Desktop\C PROJECTS\exercitiu heap test2 curse refacut\Source.c(49,43): warning C4133: 'function': incompatible types - from 'CA *' to 'Heap *'
-C:\Users\YAN\Desktop\C PROJECTS\exercitiu heap test2 curse refacut\Source.c(77,8): warning C4133: 'function': incompatible types - from 'CA *' to 'Heap *'
-C:\Users\YAN\Desktop\C PROJECTS\exercitiu heap test2 curse refacut\Source.c(77,38): warning C4133: 'function': incompatible types - from 'CA *' to 'Heap *'
-  exercitiu heap test2 curse refacut.vcxproj -> C:\Users\YAN\Desktop\C PROJECTS\exercitiu heap test2 curse refacut\x64\Debug\exercitiu heap test2 curse refacut.exe

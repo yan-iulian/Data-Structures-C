@@ -1,2 +1,0 @@
-Produs1,100,23,jkdha
-Produs2,200,7876,iuhi

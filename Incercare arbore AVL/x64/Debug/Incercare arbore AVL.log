@@ -1,3 +1,0 @@
-﻿FileName.obj : error LNK2019: unresolved external symbol heaightAVL referenced in function balanceFactor
-FileName.obj : error LNK2019: unresolved external symbol printAVl referenced in function printAVL
-C:\Users\YAN\Desktop\C PROJECTS\Incercare arbore AVL\x64\Debug\Incercare arbore AVL.exe : fatal error LNK1120: 2 unresolved externals

@@ -1,7 +1,0 @@
-3,Review PR
-9,Refactor Code
-2,Merge Branches
-4,Scan Code for Vulnerabilities
-1,Update feature
-5,Delete old feature
-7,Fix bugs

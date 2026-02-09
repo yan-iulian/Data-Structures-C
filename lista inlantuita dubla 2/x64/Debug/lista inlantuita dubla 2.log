@@ -1,4 +1,0 @@
-﻿  main.c
-C:\Users\YAN\Desktop\C PROJECTS\lista inlantuita dubla 2\main.c(121,12): warning C4098: 'delete_from_start': 'void' function returning a value
-C:\Users\YAN\Desktop\C PROJECTS\lista inlantuita dubla 2\main.c(126,12): warning C4098: 'delete_from_start': 'void' function returning a value
-  lista inlantuita dubla 2.vcxproj -> C:\Users\YAN\Desktop\C PROJECTS\lista inlantuita dubla 2\x64\Debug\lista inlantuita dubla 2.exe

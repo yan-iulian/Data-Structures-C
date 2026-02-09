@@ -1,8 +1,0 @@
-8,Student.docx,6378,0
-3,Documents,4096,1
-10,main.c,1234,0
-1,Invoice.pdf,56262,0
-6,Games,4096,1
-4,Pictures,4096,1
-7,Statistics.xslsx,1356,0
-14,Image.png,3456,0

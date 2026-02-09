@@ -1,6 +1,0 @@
-﻿  Source.c
-C:\Users\YAN\Desktop\C PROJECTS\avl Curse refacut\Source.c(91,26): warning C4047: 'function': 'AVL **' differs in levels of indirection from 'AVL *'
-C:\Users\YAN\Desktop\C PROJECTS\avl Curse refacut\Source.c(91,26): warning C4024: 'rotireDreapta': different types for formal and actual parameter 1
-C:\Users\YAN\Desktop\C PROJECTS\avl Curse refacut\Source.c(98,22): warning C4047: 'function': 'AVL *' differs in levels of indirection from 'AVL **'
-C:\Users\YAN\Desktop\C PROJECTS\avl Curse refacut\Source.c(98,22): warning C4024: 'balanceFactor': different types for formal and actual parameter 1
-  avl Curse refacut.vcxproj -> C:\Users\YAN\Desktop\C PROJECTS\avl Curse refacut\x64\Debug\avl Curse refacut.exe
